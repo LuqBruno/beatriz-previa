@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..600;1,300..600&family=Jost:wght@300..500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cover.css">
+<link rel="stylesheet" href="editorial.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -33,177 +35,85 @@
 
 <main id="conteudo">
 
-<!-- ============ 1 · HERO ============ -->
-<section class="hero" id="inicio" aria-labelledby="h1">
-  <div class="hero__text">
-    <p class="eyebrow">Biomédica esteta · Harmonização facial</p>
-    <h1 id="h1" class="mask"><span class="line"><span>Resultados naturais</span></span> <span class="line"><span>começam numa</span></span> <span class="line"><span><em>conversa.</em></span></span></h1>
-    <p class="hero__lead">Antes de qualquer procedimento, eu escuto você, avalio o seu rosto e construo um planejamento pensado só para o seu caso.</p>
-    <div class="hero__cta">
-      <a class="btn" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><span class="btn__l">Agendar minha avaliação</span></a>
-      <a class="link" href="#metodo">Como é o atendimento</a>
-    </div>
-    <p class="hero__where"><span>Criciúma</span><i aria-hidden="true"></i><span>Araranguá</span><i aria-hidden="true"></i><span>Meleiro/SC</span></p>
-  </div>
-
-  <div class="hero__art" data-parallax>
-    <svg class="ring ring--a" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" pathLength="1"/></svg>
-    <svg class="ring ring--b" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" pathLength="1"/></svg>
-    <figure class="arch">
-      <img src="assets/img/camel.webp" width="746" height="882" alt="Retrato da Dra. Beatriz Manfredini, com a mão na testa e um olhar sereno, sobre fundo caramelo" fetchpriority="high">
-    </figure>
-    <p class="hero__vert" aria-hidden="true">Resultados naturais, com técnica e responsabilidade</p>
-    <p class="hero__cred">CRBM-5 8256</p>
+<section class="cover" id="inicio" aria-labelledby="h1">
+  <div class="cover-light" aria-hidden="true"></div>
+  <div class="portrait-layer"><img src="assets/img/beatriz-hero.webp" alt="Dra. Beatriz Manfredini" fetchpriority="high"></div>
+  <div class="cover-copy">
+    <p class="eyebrow">Biomédica esteta · CRBM-5 8256</p>
+    <h1 id="h1">Resultados naturais<br><em>começam numa<br> conversa.</em></h1>
+    <p class="intro">Antes de qualquer procedimento, eu escuto você e planejo um cuidado que respeita seus traços.</p>
+    <a class="btn" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar minha avaliação <span aria-hidden="true">↗</span></a>
   </div>
 </section>
-
-<!-- ============ 2 · MÉTODO (cena presa) ============ -->
-<section class="metodo" id="metodo" aria-labelledby="h-metodo" data-scene>
-  <div class="metodo__pin">
-    <div class="metodo__head">
-      <p class="eyebrow">O método</p>
-      <h2 id="h-metodo" class="mask"><span class="line"><span>Primeiro,</span></span> <span class="line"><span><em>eu escuto.</em></span></span></h2>
-    </div>
-
-    <div class="metodo__stage">
-      <svg class="face" viewBox="0 0 400 520" role="img" aria-label="Desenho de linhas de um rosto de perfil, com marcações de proporção">
-        <g class="face__hair">
-          <path pathLength="1" d="M168 34 C 120 40, 84 92, 80 170 C 76 250, 92 330, 128 392"/>
-          <path pathLength="1" d="M182 30 C 138 44, 108 96, 104 168 C 100 236, 112 300, 140 350"/>
-          <path pathLength="1" d="M196 28 C 160 44, 136 90, 132 150"/>
-        </g>
-        <g class="face__guides">
-          <line pathLength="1" x1="40" y1="34" x2="360" y2="34"/>
-          <line pathLength="1" x1="40" y1="176" x2="360" y2="176"/>
-          <line pathLength="1" x1="40" y1="326" x2="360" y2="326"/>
-          <line pathLength="1" x1="40" y1="478" x2="360" y2="478"/>
-        </g>
-        <path class="face__line" pathLength="1" d="M196 28 C 240 34, 266 78, 264 128 C 263 148, 262 160, 268 172 C 274 182, 270 192, 270 202 C 272 236, 292 272, 316 300 C 324 310, 316 322, 296 326 C 294 338, 300 348, 304 356 C 310 364, 304 370, 292 372 C 304 376, 308 386, 298 392 C 288 398, 280 406, 284 418 C 288 438, 282 462, 258 474 C 234 486, 206 486, 176 472 C 152 460, 136 440, 128 414"/>
-        <g class="face__ear">
-          <path pathLength="1" d="M164 262 C 140 250, 128 276, 142 300 C 150 314, 164 314, 170 304"/>
-          <path pathLength="1" d="M152 272 C 146 284, 150 294, 158 298"/>
-        </g>
-        <g class="face__eye">
-          <path pathLength="1" d="M236 190 C 246 180, 262 180, 274 190 C 262 198, 246 198, 236 190 Z"/>
-          <circle cx="255" cy="189" r="3.4"/>
-        </g>
-        <g class="face__plan">
-          <path pathLength="1" d="M268 172 L 316 300 L 284 418 Z"/>
-          <path pathLength="1" d="M268 172 L 284 418"/>
-          <circle class="dot" cx="268" cy="172" r="4"/>
-          <circle class="dot" cx="316" cy="300" r="4"/>
-          <circle class="dot" cx="284" cy="418" r="4"/>
-        </g>
-        <g class="face__care">
-          <circle cx="214" cy="332" r="30" pathLength="1"/>
-          <circle cx="214" cy="332" r="46" pathLength="1"/>
-        </g>
-        <g class="face__labels" aria-hidden="true">
-          <text x="44" y="28">testa</text><text x="44" y="170">olhar</text><text x="44" y="320">nariz</text><text x="44" y="472">queixo</text>
-        </g>
-      </svg>
-
-      <ol class="steps" aria-label="Etapas do atendimento">
-        <li class="step" data-step="0">
-          <button type="button" class="step__b" aria-expanded="true"><span class="step__n">01</span><span class="step__t">Escuto</span></button>
-          <div class="step__p"><p>Entendo o que incomoda você, sem pressa e sem roteiro pronto.</p></div>
-        </li>
-        <li class="step" data-step="1">
-          <button type="button" class="step__b" aria-expanded="false"><span class="step__n">02</span><span class="step__t">Avalio</span></button>
-          <div class="step__p"><p>Olho o seu rosto, as suas características e os seus objetivos.</p></div>
-        </li>
-        <li class="step" data-step="2">
-          <button type="button" class="step__b" aria-expanded="false"><span class="step__n">03</span><span class="step__t">Planejo</span></button>
-          <div class="step__p"><p>Definimos, juntas, o tratamento que realmente faz sentido para o seu caso.</p></div>
-        </li>
-        <li class="step" data-step="3">
-          <button type="button" class="step__b" aria-expanded="false"><span class="step__n">04</span><span class="step__t">Cuido</span></button>
-          <div class="step__p"><p>Só o necessário: saber quando não é preciso fazer mais também faz parte.</p></div>
-        </li>
-      </ol>
-    </div>
-    <p class="metodo__src">Etapas a partir das legendas da Dra. Beatriz no Instagram (06/08 e 06/10/2026).</p>
-  </div>
-</section>
-
+<nav class="service-index" aria-label="Conheça os cuidados"><a href="#harmonizacao">Harmonização facial <i>↘</i></a><a href="#labios">Lábios <i>↘</i></a><a href="#botox">Botox <i>↘</i></a></nav>
 <!-- ============ 3 · CUIDADOS ============ -->
-<section class="cuidados" id="cuidados" aria-labelledby="h-cuidados">
-  <div class="cuidados__head">
-    <div>
-    <p class="eyebrow">Cuidados</p>
-    <h2 id="h-cuidados" class="mask"><span class="line"><span>Sem excessos,</span></span> <span class="line"><span><em>com intenção.</em></span></span></h2>
+<section class="care-edit" id="cuidados" aria-labelledby="h-cuidados">
+  <div class="care-spread">
+    <div class="care-reading">
+      <p class="eyebrow">Cuidados</p>
+      <h2 id="h-cuidados">Sem excessos,<br><em>com intenção.</em></h2>
+      <div class="care-list">
+        <article class="care-row" id="harmonizacao">
+          <h3>Harmonização facial</h3>
+          <p>Curvas, proporções e a singularidade de cada traço: valorizar sem excessos, respeitando a essência de cada pessoa.</p>
+          <a class="care-link" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20saber%20mais%20sobre%20harmoniza%C3%A7%C3%A3o%20facial." target="_blank" rel="noopener">Perguntar sobre harmonização</a>
+        </article>
+        <article class="care-row" id="labios">
+          <h3>Lábios</h3>
+          <p>Contorno, volume e proporção pensados para o seu rosto. A tela é única, e cada resultado também.</p>
+          <a class="care-link" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20saber%20mais%20sobre%20o%20tratamento%20dos%20l%C3%A1bios." target="_blank" rel="noopener">Perguntar sobre lábios</a>
+        </article>
+        <article class="care-row" id="botox">
+          <h3>Botox</h3>
+          <p>Pequenos ajustes que realçam o que você já gosta em si, sem perder aquilo que faz você se reconhecer.</p>
+          <a class="care-link" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20saber%20mais%20sobre%20o%20botox." target="_blank" rel="noopener">Perguntar sobre botox</a>
+        </article>
+      </div>
     </div>
-    <blockquote class="quote" data-reveal>
+    <aside class="care-portrait" aria-label="O olhar da profissional">
+      <div class="care-photo"><img src="assets/img/escuta-vermelho.webp" width="716" height="984" loading="lazy" decoding="async" alt="Dra. Beatriz Manfredini, de blazer vermelho, sorrindo com as mãos junto ao rosto"></div>
+      <blockquote class="care-quote">
       <p>Naturalidade não está na ausência de intervenções. Está em saber o que fazer, quanto utilizar e, principalmente, quando não é preciso fazer mais.</p>
       <footer>Dra. Beatriz Manfredini · Instagram, 06/10/2026</footer>
     </blockquote>
-  </div>
-
-  <div class="panels" data-panels>
-    <article class="panel is-open" data-reveal>
-      <img src="assets/img/escuta-vermelho.webp" width="716" height="984" alt="Dra. Beatriz Manfredini sorrindo, com as mãos junto ao rosto, de blazer vermelho" loading="lazy">
-      <div class="panel__in">
-        <button type="button" class="panel__b" aria-expanded="true"><span class="panel__n">01</span><span class="panel__t">Harmonização facial</span></button>
-        <div class="panel__p">
-          <div>
-          <p>Curvas, proporções e a singularidade de cada traço: valorizar sem excessos, respeitando a essência de cada pessoa.</p>
-          <a class="link link--light" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20saber%20mais%20sobre%20harmoniza%C3%A7%C3%A3o%20facial." target="_blank" rel="noopener">Perguntar sobre harmonização</a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <article class="panel" data-reveal>
-      <img src="assets/img/labios-triptico.webp" width="514" height="640" alt="Três fotos de lábios: a tela, a artista aplicando e a obra de arte" loading="lazy">
-      <div class="panel__in">
-        <button type="button" class="panel__b" aria-expanded="false"><span class="panel__n">02</span><span class="panel__t">Lábios</span></button>
-        <div class="panel__p">
-          <div>
-          <p>Contorno, volume e proporção pensados para o seu rosto. A tela é única, e cada resultado também.</p>
-          <a class="link link--light" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20saber%20mais%20sobre%20o%20tratamento%20dos%20l%C3%A1bios." target="_blank" rel="noopener">Perguntar sobre lábios</a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <article class="panel" data-reveal>
-      <img src="assets/img/naturalidade.webp" width="512" height="640" alt="Dra. Beatriz Manfredini de terninho rosa, sentada, com a frase: naturalidade não significa ausência de procedimentos" loading="lazy">
-      <div class="panel__in">
-        <button type="button" class="panel__b" aria-expanded="false"><span class="panel__n">03</span><span class="panel__t">Botox</span></button>
-        <div class="panel__p">
-          <div>
-          <p>Pequenos ajustes que realçam o que você já gosta em si, sem perder aquilo que faz você se reconhecer.</p>
-          <a class="link link--light" data-wa href="https://wa.me/5548998266000?text=Ol%C3%A1%2C%20Dra.%20Beatriz!%20Gostaria%20de%20saber%20mais%20sobre%20o%20botox." target="_blank" rel="noopener">Perguntar sobre botox</a>
-          </div>
-        </div>
-      </div>
-    </article>
+    </aside>
   </div>
 </section>
 
 <!-- ============ 4 · RESULTADO ============ -->
-<section class="resultado" id="resultado" aria-labelledby="h-res">
-  <div class="resultado__text">
-    <p class="eyebrow">Antes e depois</p>
-    <h2 id="h-res" class="mask"><span class="line"><span>A tela é única.</span></span> <span class="line"><span><em>Cada resultado também.</em></span></span></h2>
-    <p class="resultado__lead" data-reveal>Cuidar antes que as mudanças se tornem mais evidentes não é tentar parar o tempo. É acompanhar o processo de forma consciente.</p>
-    <p class="resultado__note" data-reveal>Imagem publicada no Instagram da Dra. Beatriz em 08/09/2026, usada nesta prévia como exemplo. Os resultados variam de pessoa para pessoa.</p>
-  </div>
-
-  <figure class="ba" data-ba style="--x:50%">
+<section class="case-edit" id="resultado" aria-labelledby="h-res">
+  <div class="case-spread">
+    <div class="case-copy">
+      <p class="eyebrow">Antes e depois</p>
+      <h2 id="h-res">Cada rosto,<br><em>seu resultado.</em></h2>
+      <p>Observe os dois registros publicados pela Dra. Beatriz. Os resultados variam de pessoa para pessoa.</p>
+      <a class="case-source" href="https://www.instagram.com/p/DdC4hawgBtM/" target="_blank" rel="noopener">Ver publicação original <span aria-hidden="true">↗</span></a>
+      <p class="case-date"><time datetime="2026-09-08">08 de setembro de 2026</time></p>
+    </div>
+    <figure class="ba" data-ba style="--x:50%">
     <div class="ba__frame">
-      <img class="ba__img ba__img--after" src="assets/img/ba-depois.webp" width="800" height="524" alt="Rosto depois: pele e contornos mais uniformes, mantendo a expressão" loading="lazy">
-      <img class="ba__img ba__img--before" src="assets/img/ba-antes.webp" width="800" height="524" alt="Rosto antes: linhas de referência tracejadas ao lado do nariz" loading="lazy">
+      <img class="ba__img ba__img--after" src="assets/img/ba-depois.webp" width="800" height="524" alt="Registro posterior da mesma região do rosto" loading="lazy">
+      <img class="ba__img ba__img--before" src="assets/img/ba-antes.webp" width="800" height="524" alt="Registro inicial, com marcações ao lado do nariz" loading="lazy">
       <span class="ba__tag ba__tag--l">Antes</span>
       <span class="ba__tag ba__tag--r">Depois</span>
       <span class="ba__line" aria-hidden="true"><i class="ba__knob"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i></span>
-      <input class="ba__range" type="range" min="0" max="100" value="50" step="1" aria-label="Arraste para comparar o antes e o depois">
+      <input class="ba__range" type="range" min="0" max="100" value="50" step="1" aria-label="Comparação das fotografias" aria-describedby="case-instruction">
     </div>
-    <figcaption><span>Começa assim…</span><span>Mas pode ficar assim.</span></figcaption>
+    <figcaption id="case-instruction">Deslize a divisória para comparar as fotos.</figcaption>
   </figure>
+  </div>
 </section>
 
 <!-- ============ 5 · CONTATO ============ -->
+<section class="consult" id="metodo" aria-labelledby="metodo-title">
+  <div><p class="eyebrow">O atendimento</p><h2 id="metodo-title">Primeiro,<br><em>eu escuto.</em></h2></div>
+  <ol>
+    <li><span>01</span><div><h3>Escuto</h3><p>Entendo o que incomoda você, sem pressa e sem roteiro pronto.</p></div></li>
+    <li><span>02</span><div><h3>Avalio</h3><p>Olho o seu rosto, as suas características e os seus objetivos.</p></div></li>
+    <li><span>03</span><div><h3>Planejo</h3><p>Definimos, juntas, o tratamento que realmente faz sentido para o seu caso.</p></div></li>
+    <li><span>04</span><div><h3>Cuido</h3><p>Só o necessário: saber quando não é preciso fazer mais também faz parte.</p></div></li>
+  </ol>
+</section>
 <section class="contato" id="contato" aria-labelledby="h-contato" data-contact>
   <div class="contato__in">
     <p class="eyebrow eyebrow--light">Onde atendo</p>
@@ -238,3 +148,5 @@
 <script src="app.js" defer></script>
 </body>
 </html>
+
+
